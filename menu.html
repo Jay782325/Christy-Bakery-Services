@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Christy Bakery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <style>
+      body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #fffbe6 0%, #ffe5ec 100%);
+      color: #212529;
+    }
+        .card img {
+  height: 500px;
+  object-fit: cover;
+  }
+  .card-img-top {
+    height: 520px;       /* make all images the same height */
+    object-fit: cover;   /* crop edges so it looks neat */
+    width: 100%;         /* always fit the card width */
+  }
+  </style>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Christy Bakery</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-10 text-center p-4 bg-white rounded shadow" style="background:rgba(255,255,255,0.85);">
+      <h2 class="fw-bold mb-3 text-warning">Discover Our Delicious Menu</h2>
+      <p class="lead mb-2">
+        Welcome to the heart of Christy Bakery Services!<br>
+        Explore our wide selection of freshly baked cakes, bread, and pastries, each crafted with love and the finest ingredients.<br>
+        Whether you crave something sweet or savory, our menu is designed to delight every taste.<br>
+        <strong>Browse below and find your new favorite treat!</strong>
+        <h2 class="fw-bold mb-3 text-warning">Order or Ask Us Anything</h2>
+      </p>
+      <a href="contact.html" class="btn btn-warning btn-lg mt-2">Explore our Contact Us</a>
+    </div>
+  </div>
+</section>
+
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <div class="text-center mb-3">
+      <button class="btn btn-warning filter-btn" data-category="all">All</button>
+      <button class="btn btn-warning filter-btn" data-category="cakes">Cakes</button>
+      <button class="btn btn-warning filter-btn" data-category="bread">Bread</button>
+      <button class="btn btn-warning filter-btn" data-category="pastries">Pastries</button>
+    </div>
+    <div class="row" id="menu-items"></div>
+  </section>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Christy Bakery Services. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+ 
+</body>
+</html>
